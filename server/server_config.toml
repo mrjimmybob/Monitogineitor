@@ -1,0 +1,14 @@
+# server_config.toml (optional - will use env vars/defaults if missing)
+[database]
+host = "server_host"
+port = "server_port"
+user = "dbuser"
+password = "dbpassword"
+dbname = "dbname"
+
+[server]
+port = "server_port"
+api_key = "your_api_key"
+
+[timeout]
+default_expire_seconds = 180 # default timeout in seconds

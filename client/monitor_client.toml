@@ -1,0 +1,26 @@
+[agent]
+company_id = "your_company_id"
+api_endpoint = "http://your_server_host:your_server_port/api/status"
+api_key = "your_api_key"
+poll_interval = 30
+
+[[resources]]
+name = "Google DNS"
+type = "ping"
+target = "8.8.8.8"
+
+[[resources]]
+name = "Local Gateway"
+type = "ping"
+target = "192.168.1.1"
+
+[[resources]]
+name = "File Server"
+type = "ping"
+target = "192.168.1.226"
+
+[[resources]]
+name = "Web Application"
+type = "http"
+target = "http://192.168.1.20:8080"
+timeout = 10
